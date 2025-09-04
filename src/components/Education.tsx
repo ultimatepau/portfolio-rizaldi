@@ -45,7 +45,7 @@ const Education = () => {
                   {/* Timeline dot */}
                   <div className="absolute left-6 w-4 h-4 bg-primary rounded-full border-4 border-background hidden md:block"></div>
                   
-                  <Card className="md:ml-16 card-gradient border-border shadow-elegant hover:shadow-glow transition-smooth">
+                  <Card className="md:ml-16 minimal-card hover:shadow-card-hover transition-smooth">
                     <CardContent className="p-6">
                       <div className="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
                         <div className="flex-1">

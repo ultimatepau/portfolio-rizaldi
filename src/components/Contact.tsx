@@ -48,7 +48,7 @@ const Contact = () => {
   ];
 
   return (
-    <section id="contact" className="py-20 bg-secondary/20">
+    <section id="contact" className="py-20 subtle-bg">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-primary">Get In Touch</h2>
@@ -59,7 +59,7 @@ const Contact = () => {
         
         <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
           {/* Contact Form */}
-          <Card className="card-gradient border-border shadow-elegant">
+          <Card className="minimal-card">
             <CardHeader>
               <CardTitle className="text-2xl text-primary">Send a Message</CardTitle>
             </CardHeader>
@@ -112,7 +112,7 @@ const Contact = () => {
                   />
                 </div>
                 
-                <Button type="submit" className="w-full shadow-glow hover:scale-105 transition-smooth">
+                <Button type="submit" className="w-full hover:scale-105 transition-smooth">
                   Send Message
                 </Button>
               </form>
@@ -121,7 +121,7 @@ const Contact = () => {
           
           {/* Contact Information */}
           <div className="space-y-6">
-            <Card className="card-gradient border-border shadow-elegant">
+            <Card className="minimal-card">
               <CardHeader>
                 <CardTitle className="text-2xl text-primary">Contact Information</CardTitle>
               </CardHeader>
@@ -146,7 +146,7 @@ const Contact = () => {
               </CardContent>
             </Card>
             
-            <Card className="card-gradient border-border shadow-elegant">
+            <Card className="minimal-card">
               <CardHeader>
                 <CardTitle className="text-2xl text-primary">Social Links</CardTitle>
               </CardHeader>

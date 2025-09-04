@@ -84,7 +84,7 @@ const Skills = () => {
   ];
 
   return (
-    <section id="skills" className="py-20 bg-secondary/20">
+    <section id="skills" className="py-20 subtle-bg">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-primary">Tech Stack</h2>
@@ -95,7 +95,7 @@ const Skills = () => {
         
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
           {skillCategories.map((category, index) => (
-            <Card key={index} className="card-gradient border-border shadow-elegant hover:shadow-glow transition-smooth">
+            <Card key={index} className="minimal-card hover:shadow-card-hover transition-smooth">
               <CardHeader>
                 <CardTitle className="flex items-center gap-3 text-primary">
                   {category.icon}
@@ -119,14 +119,14 @@ const Skills = () => {
           ))}
         </div>
         
-        <Card className="card-gradient border-border shadow-elegant">
+        <Card className="minimal-card">
           <CardHeader>
             <CardTitle className="text-center text-primary">Tools & Technologies</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="flex flex-wrap gap-3 justify-center">
               {tools.map((tool, index) => (
-                <Badge key={index} variant="secondary" className="skill-gradient hover:scale-105 transition-smooth">
+                <Badge key={index} variant="secondary" className="hover:scale-105 transition-smooth">
                   {tool}
                 </Badge>
               ))}

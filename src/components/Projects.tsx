@@ -88,14 +88,14 @@ const Projects = () => {
           <h3 className="text-2xl font-bold mb-8 text-center">Featured Projects</h3>
           <div className="grid md:grid-cols-2 gap-8">
             {featuredProjects.map((project, index) => (
-              <Card key={index} className="card-gradient border-border shadow-elegant hover:shadow-glow transition-smooth group overflow-hidden">
+              <Card key={index} className="minimal-card hover:shadow-card-hover transition-smooth group overflow-hidden">
                 <div className="relative overflow-hidden">
                   <img 
                     src={project.image} 
                     alt={project.title}
                     className="w-full h-48 object-cover transition-smooth group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-smooth" />
+                  <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-smooth" />
                 </div>
                 
                 <CardHeader>
@@ -139,7 +139,7 @@ const Projects = () => {
           <h3 className="text-2xl font-bold mb-8 text-center">Other Projects</h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {otherProjects.map((project, index) => (
-              <Card key={index} className="card-gradient border-border shadow-elegant hover:shadow-glow transition-smooth group">
+              <Card key={index} className="minimal-card hover:shadow-card-hover transition-smooth group">
                 <CardHeader>
                   <CardTitle className="flex items-center gap-3 text-primary text-lg">
                     {project.icon}
