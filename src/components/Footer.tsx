@@ -20,9 +20,9 @@ const Footer = () => {
           </Button>
           
           <div className="mb-6">
-            <h3 className="text-xl font-bold text-primary mb-2">Portfolio</h3>
+            <h3 className="text-xl font-bold text-primary mb-2">Muhammad Rizaldi</h3>
             <p className="text-muted-foreground">
-              Software Engineer based in Bandung, Indonesia
+              Software Engineer specialized in React.js & Next.js
             </p>
           </div>
           

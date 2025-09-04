@@ -9,14 +9,14 @@ const Contact = () => {
     {
       icon: <Mail className="w-5 h-5" />,
       label: "Email",
-      value: "your.email@example.com",
-      href: "mailto:your.email@example.com"
+      value: "mrizaldi2@gmail.com",
+      href: "mailto:mrizaldi2@gmail.com"
     },
     {
       icon: <Phone className="w-5 h-5" />,
       label: "Phone",
-      value: "+62 812-3456-7890",
-      href: "tel:+6281234567890"
+      value: "+62 855-8332-124",
+      href: "tel:+628558332124"
     },
     {
       icon: <MapPin className="w-5 h-5" />,
@@ -31,19 +31,19 @@ const Contact = () => {
       icon: <Github className="w-5 h-5" />,
       label: "GitHub",
       href: "#",
-      username: "@yourusername"
+      username: "@mrizaldi"
     },
     {
       icon: <Linkedin className="w-5 h-5" />,
       label: "LinkedIn",
-      href: "#",
-      username: "Your Name"
+      href: "https://www.linkedin.com/in/mrizaldi/",
+      username: "Muhammad Rizaldi"
     },
     {
       icon: <MessageSquare className="w-5 h-5" />,
-      label: "Discord",
-      href: "#",
-      username: "yourusername#1234"
+      label: "Email",
+      href: "mailto:mrizaldi2@gmail.com",
+      username: "mrizaldi2@gmail.com"
     }
   ];
 

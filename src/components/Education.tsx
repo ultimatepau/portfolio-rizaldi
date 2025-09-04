@@ -5,22 +5,22 @@ import { GraduationCap, Calendar, Award } from "lucide-react";
 const Education = () => {
   const educationData = [
     {
-      degree: "Bachelor of Computer Science",
-      institution: "Universitas Telkom (Telkom University)",
+      degree: "Bachelor of Informatics Engineering",
+      institution: "Widyatama University",
       location: "Bandung, Indonesia",
-      period: "2018 - 2022",
-      gpa: "3.7/4.0",
-      achievements: ["Magna Cum Laude", "Dean's List", "Best Final Project"],
-      description: "Specialized in Software Engineering with focus on web development and mobile applications."
+      period: "2023 - 2027 (Expected)",
+      gpa: "In Progress",
+      achievements: ["Active Student", "Continuing Education"],
+      description: "Currently pursuing Bachelor's degree in Informatics Engineering while working as a professional software engineer."
     },
     {
-      degree: "High School Diploma",
-      institution: "SMA Negeri 1 Bandung",
+      degree: "Vocational High School - Software Engineering",
+      institution: "SMK Negeri 4 Bandung",
       location: "Bandung, Indonesia", 
-      period: "2015 - 2018",
-      gpa: "3.9/4.0",
-      achievements: ["Valedictorian", "Programming Club President"],
-      description: "Mathematics and Natural Sciences program with focus on computer science."
+      period: "2014 - 2017",
+      gpa: "Graduated",
+      achievements: ["Software Engineering Major", "Technical Skills Foundation"],
+      description: "Specialized in Software Engineering with foundational knowledge in programming and software development."
     }
   ];
 
@@ -62,7 +62,7 @@ const Education = () => {
                             <Calendar className="w-4 h-4 text-primary" />
                             <Badge variant="outline">{edu.period}</Badge>
                           </div>
-                          <p className="text-sm text-muted-foreground">GPA: {edu.gpa}</p>
+                          <p className="text-sm text-muted-foreground">Status: {edu.gpa}</p>
                         </div>
                       </div>
                       

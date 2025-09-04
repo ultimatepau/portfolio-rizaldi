@@ -9,71 +9,71 @@ const Skills = () => {
       title: "Frontend Development",
       icon: <Globe className="w-6 h-6" />,
       skills: [
-        { name: "React.js", level: 90 },
-        { name: "TypeScript", level: 85 },
-        { name: "Next.js", level: 80 },
-        { name: "Vue.js", level: 75 },
-        { name: "Tailwind CSS", level: 90 },
-        { name: "JavaScript", level: 95 }
+        "React.js",
+        "Next.js", 
+        "TypeScript",
+        "JavaScript",
+        "Tailwind CSS",
+        "Vue.js"
       ]
     },
     {
       title: "Backend Development", 
       icon: <Server className="w-6 h-6" />,
       skills: [
-        { name: "Node.js", level: 85 },
-        { name: "Python", level: 80 },
-        { name: "Express.js", level: 85 },
-        { name: "FastAPI", level: 75 },
-        { name: "REST APIs", level: 90 },
-        { name: "GraphQL", level: 70 }
+        "Node.js",
+        "Express.js",
+        "Python",
+        "FastAPI",
+        "REST APIs",
+        "GraphQL"
       ]
     },
     {
       title: "Database & Storage",
       icon: <Database className="w-6 h-6" />,
       skills: [
-        { name: "PostgreSQL", level: 85 },
-        { name: "MongoDB", level: 80 },
-        { name: "Redis", level: 75 },
-        { name: "Prisma", level: 80 },
-        { name: "Supabase", level: 85 },
-        { name: "Firebase", level: 80 }
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "Prisma",
+        "Supabase",
+        "Firebase"
       ]
     },
     {
       title: "Mobile Development",
       icon: <Smartphone className="w-6 h-6" />,
       skills: [
-        { name: "React Native", level: 80 },
-        { name: "Flutter", level: 75 },
-        { name: "Expo", level: 85 },
-        { name: "Android", level: 70 },
-        { name: "iOS", level: 65 }
+        "React Native",
+        "Flutter",
+        "Expo",
+        "Android Development",
+        "iOS Development"
       ]
     },
     {
       title: "Cloud & DevOps",
       icon: <Cloud className="w-6 h-6" />,
       skills: [
-        { name: "AWS", level: 75 },
-        { name: "Vercel", level: 90 },
-        { name: "Docker", level: 80 },
-        { name: "Git", level: 95 },
-        { name: "CI/CD", level: 75 },
-        { name: "Linux", level: 80 }
+        "AWS",
+        "Vercel",
+        "Docker",
+        "Git & GitHub",
+        "CI/CD",
+        "Linux"
       ]
     },
     {
       title: "Programming Languages",
       icon: <Code className="w-6 h-6" />,
       skills: [
-        { name: "JavaScript", level: 95 },
-        { name: "TypeScript", level: 90 },
-        { name: "Python", level: 85 },
-        { name: "Java", level: 75 },
-        { name: "Dart", level: 70 },
-        { name: "Go", level: 60 }
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "Java",
+        "Dart",
+        "Go"
       ]
     }
   ];
@@ -87,9 +87,9 @@ const Skills = () => {
     <section id="skills" className="py-20 subtle-bg">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-primary">Tech Stack</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-primary">Expertise</h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Technologies and tools I use to bring ideas to life
+            Technologies and tools I specialize in
           </p>
         </div>
         
@@ -103,14 +103,11 @@ const Skills = () => {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="space-y-4">
+                <div className="grid grid-cols-2 gap-3">
                   {category.skills.map((skill, skillIndex) => (
-                    <div key={skillIndex}>
-                      <div className="flex justify-between items-center mb-2">
-                        <span className="text-sm font-medium">{skill.name}</span>
-                        <span className="text-xs text-muted-foreground">{skill.level}%</span>
-                      </div>
-                      <Progress value={skill.level} className="h-2" />
+                    <div key={skillIndex} className="flex items-center gap-2">
+                      <div className="w-2 h-2 bg-primary rounded-full flex-shrink-0"></div>
+                      <span className="text-sm font-medium">{skill}</span>
                     </div>
                   ))}
                 </div>

@@ -16,11 +16,11 @@ const Hero = () => {
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary">
-            Software Engineer
+            Muhammad Rizaldi
           </h1>
           
           <p className="text-xl md:text-2xl text-muted-foreground mb-4 max-w-2xl mx-auto">
-            Crafting innovative solutions with code
+            Software Engineer with 7+ years of expertise in React.js & Next.js
           </p>
           
           <p className="text-lg text-muted-foreground mb-8">

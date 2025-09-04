@@ -19,13 +19,14 @@ const About = () => {
               <CardContent className="p-6">
                 <h3 className="text-2xl font-semibold mb-4 text-primary">Professional Summary</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  I'm a dedicated software engineer with a passion for creating innovative solutions. 
-                  My journey in technology began with curiosity and has evolved into expertise across 
-                  multiple domains of software development.
+                  I'm Muhammad Rizaldi, a dedicated software engineer with over 7 years of experience 
+                  specializing in React.js and Next.js development. My passion lies in creating 
+                  scalable, efficient web applications that deliver exceptional user experiences.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  Based in the vibrant tech community of Bandung, Indonesia, I enjoy collaborating 
-                  with teams to build products that solve real-world problems and enhance user experiences.
+                  Currently pursuing my Informatics Engineering degree while continuing to build 
+                  innovative solutions. Based in Bandung, Indonesia, I enjoy working with modern 
+                  technologies and contributing to meaningful projects.
                 </p>
               </CardContent>
             </Card>
@@ -67,7 +68,7 @@ const About = () => {
                     <Calendar className="w-5 h-5 text-primary" />
                     <div>
                       <p className="font-medium">Experience</p>
-                      <p className="text-muted-foreground">3+ Years in Software Development</p>
+                      <p className="text-muted-foreground">7+ Years in React.js & Next.js Development</p>
                     </div>
                   </div>
                 </div>
@@ -75,11 +76,11 @@ const About = () => {
                 <div className="mt-6">
                   <p className="font-medium mb-3">Interests</p>
                   <div className="flex flex-wrap gap-2">
+                    <Badge variant="secondary">React.js Expert</Badge>
+                    <Badge variant="secondary">Next.js Specialist</Badge>
+                    <Badge variant="secondary">Full-Stack Development</Badge>
                     <Badge variant="secondary">Open Source</Badge>
-                    <Badge variant="secondary">AI/ML</Badge>
-                    <Badge variant="secondary">Mobile Development</Badge>
-                    <Badge variant="secondary">Cloud Computing</Badge>
-                    <Badge variant="secondary">Tech Community</Badge>
+                    <Badge variant="secondary">Tech Innovation</Badge>
                   </div>
                 </div>
               </CardContent>
