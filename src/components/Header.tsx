@@ -13,6 +13,15 @@ const Header = () => {
     { href: "#contact", label: "Contact" },
   ];
 
+  function downloadCV() {
+    const link = document.createElement("a")
+    link.href = "/cv.pdf"
+    link.download = "cv.pdf" // nama file saat didownload
+    document.body.appendChild(link)
+    link.click()
+    document.body.removeChild(link)
+  }
+
   return (
     <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-sm bg-background/90 border-b border-border">
       <nav className="container mx-auto px-6 py-4">
@@ -32,7 +41,7 @@ const Header = () => {
                 {item.label}
               </a>
             ))}
-            <Button variant="outline" size="sm">
+            <Button onClick={downloadCV} variant="outline" size="sm">
               Download CV
             </Button>
           </div>

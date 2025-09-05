@@ -1,16 +1,17 @@
 import { Button } from "@/components/ui/button";
 import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
 import heroImage from "@/assets/hero-bg.jpg";
+import me from "@/assets/me.jpeg";
 
 const Hero = () => {
   return (
     <section id="home" className="min-h-screen flex items-center justify-center relative">
       <div className="container mx-auto px-6 z-10">
         <div className="text-center animate-fade-in">
-          <div className="animate-float mb-8">
+          <div className="mb-8">
             <div className="w-32 h-32 mx-auto mb-8 rounded-full bg-primary/5 border border-border p-1">
               <div className="w-full h-full rounded-full bg-secondary flex items-center justify-center text-4xl font-bold text-primary">
-                SE
+                <img src={me} className="w-full h-full" style={{ borderRadius: 'inherit' }} />
               </div>
             </div>
           </div>
@@ -28,22 +29,36 @@ const Hero = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
-            <Button size="lg" className="hover:scale-105 transition-smooth">
+            <Button onClick={() => {
+              const projectsSection = document.getElementById('projects');
+              const navHeight = document.querySelector('nav').clientHeight;
+              // Periksa apakah elemen tersebut ada
+              if (projectsSection) {
+                // Dapatkan posisi vertikal elemen dari bagian atas dokumen
+                const yPosition = projectsSection.offsetTop;
+                
+                // Gulir ke posisi tersebut dengan efek smooth
+                window.scrollTo({
+                  top: yPosition - navHeight,
+                  behavior: 'smooth'
+                });
+              }
+            }} size="lg" className="hover:scale-105 transition-smooth">
               View My Work
             </Button>
-            <Button variant="outline" size="lg" className="hover:scale-105 transition-smooth">
+            <Button onClick={() => window.open('https://wa.me/628558332124', '_blank')} variant="outline" size="lg" className="hover:scale-105 transition-smooth">
               Get In Touch
             </Button>
           </div>
           
           <div className="flex justify-center space-x-6">
-            <Button variant="ghost" size="icon" className="hover:scale-110 transition-smooth">
+            <Button onClick={() => window.open('https://github.com/ultimatepau', '_blank')} variant="ghost" size="icon" className="hover:scale-110 transition-smooth">
               <Github size={24} />
             </Button>
-            <Button variant="ghost" size="icon" className="hover:scale-110 transition-smooth">
+            <Button onClick={() => window.open('https://www.linkedin.com/in/mrizaldi/', '_blank')} variant="ghost" size="icon" className="hover:scale-110 transition-smooth">
               <Linkedin size={24} />
             </Button>
-            <Button variant="ghost" size="icon" className="hover:scale-110 transition-smooth">
+            <Button onClick={() => window.open('mailto:mrizaldi2@gmail.com')} variant="ghost" size="icon" className="hover:scale-110 transition-smooth">
               <Mail size={24} />
             </Button>
           </div>

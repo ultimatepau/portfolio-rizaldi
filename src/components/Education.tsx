@@ -70,7 +70,7 @@ const Education = () => {
                         {edu.description}
                       </p>
                       
-                      <div>
+                      {/* <div>
                         <div className="flex items-center gap-2 mb-3">
                           <Award className="w-4 h-4 text-primary" />
                           <p className="font-medium">Achievements</p>
@@ -82,7 +82,7 @@ const Education = () => {
                             </Badge>
                           ))}
                         </div>
-                      </div>
+                      </div> */}
                     </CardContent>
                   </Card>
                 </div>

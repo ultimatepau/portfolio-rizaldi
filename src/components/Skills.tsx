@@ -13,20 +13,20 @@ const Skills = () => {
         "Next.js", 
         "TypeScript",
         "JavaScript",
-        "Tailwind CSS",
-        "Vue.js"
+        "Tailwind CSS"
       ]
     },
     {
       title: "Backend Development", 
       icon: <Server className="w-6 h-6" />,
       skills: [
-        "Node.js",
-        "Express.js",
-        "Python",
-        "FastAPI",
-        "REST APIs",
-        "GraphQL"
+        "Laravel",
+        "Lumen",
+        "CodeIgniter",
+        "PHP",
+        "Express",
+        "REST API",
+        // "GraphQL"
       ]
     },
     {
@@ -34,10 +34,10 @@ const Skills = () => {
       icon: <Database className="w-6 h-6" />,
       skills: [
         "PostgreSQL",
-        "MongoDB",
-        "Redis",
-        "Prisma",
-        "Supabase",
+        "MySQL",
+        // "Redis",
+        // "Prisma",
+        // "Supabase",
         "Firebase"
       ]
     },
@@ -46,17 +46,17 @@ const Skills = () => {
       icon: <Smartphone className="w-6 h-6" />,
       skills: [
         "React Native",
-        "Flutter",
-        "Expo",
-        "Android Development",
-        "iOS Development"
+        // "Flutter",
+        // "Expo",
+        // "Android Development",
+        // "iOS Development"
       ]
     },
     {
       title: "Cloud & DevOps",
       icon: <Cloud className="w-6 h-6" />,
       skills: [
-        "AWS",
+        // "AWS",
         "Vercel",
         "Docker",
         "Git & GitHub",
@@ -64,18 +64,18 @@ const Skills = () => {
         "Linux"
       ]
     },
-    {
-      title: "Programming Languages",
-      icon: <Code className="w-6 h-6" />,
-      skills: [
-        "JavaScript",
-        "TypeScript",
-        "Python",
-        "Java",
-        "Dart",
-        "Go"
-      ]
-    }
+    // {
+    //   title: "Programming Languages",
+    //   icon: <Code className="w-6 h-6" />,
+    //   skills: [
+    //     "JavaScript",
+    //     "TypeScript",
+    //     "Python",
+    //     "Java",
+    //     "Dart",
+    //     "Go"
+    //   ]
+    // }
   ];
 
   const tools = [

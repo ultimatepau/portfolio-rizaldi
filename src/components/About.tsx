@@ -13,7 +13,7 @@ const About = () => {
           </p>
         </div>
         
-        <div className="grid md:grid-cols-2 gap-12 items-center">
+        <div className="grid md:grid-cols-2 gap-12">
           <div className="space-y-6">
             <Card className="minimal-card">
               <CardContent className="p-6">
@@ -31,7 +31,7 @@ const About = () => {
               </CardContent>
             </Card>
             
-            <div className="grid grid-cols-2 gap-4">
+            {/* <div className="grid grid-cols-2 gap-4">
               <Card className="minimal-card">
                 <CardContent className="p-4 text-center">
                   <Code className="w-8 h-8 text-primary mx-auto mb-2" />
@@ -47,7 +47,7 @@ const About = () => {
                   <p className="text-sm text-muted-foreground">Enthusiast</p>
                 </CardContent>
               </Card>
-            </div>
+            </div> */}
           </div>
           
           <div className="space-y-6">

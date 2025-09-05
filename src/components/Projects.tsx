@@ -2,69 +2,79 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { ExternalLink, Github, Smartphone, Globe, ShoppingCart } from "lucide-react";
-import project1 from "@/assets/project-placeholder-1.jpg";
-import project2 from "@/assets/project-placeholder-2.jpg";
+import project1 from "@/assets/int.webp";
+import project2 from "@/assets/fab.webp";
 import project3 from "@/assets/project-placeholder-3.jpg";
 
 const Projects = () => {
   const projects = [
     {
-      title: "Task Management Dashboard",
-      description: "A comprehensive task management application with real-time collaboration features, built using React and Node.js. Features include drag-and-drop task organization, team collaboration, and progress tracking.",
+      title: "Subsidi Tepat MyPertamina",
+      description: "A dedicated web platform for obtaining a QR code to purchase subsidized fuel. The site offers a simple, secure registration process and instant QR code generation, streamlining the experience at the gas station.",
       image: project1,
       icon: <Globe className="w-6 h-6" />,
-      technologies: ["React", "TypeScript", "Node.js", "PostgreSQL", "Socket.io", "Tailwind CSS"],
-      liveUrl: "#",
+      technologies: ["React", "NextJS", "Redux", "ECMAScript", "Tailwind CSS"],
+      liveUrl: "https://subsiditepat.mypertamina.id",
+      githubUrl: "#",
+      featured: false
+    },
+    {
+      title: "Digistar Internship Telkom",
+      description: "A web platform dedicated to Telkom's corporate internship recruitment, connecting students with valuable opportunities. It features a streamlined application process and a centralized dashboard for recruiters to manage all applications efficiently, from submission to selection.",
+      image: project1,
+      icon: <Globe className="w-6 h-6" />,
+      technologies: ["React", "NextJS", "Redux", "ECMAScript", "Tailwind CSS"],
+      liveUrl: "https://internship.telkom.co.id/",
       githubUrl: "#",
       featured: true
     },
     {
-      title: "Mobile Banking App",
-      description: "A secure mobile banking application with biometric authentication, transaction history, and budget tracking. Built with React Native and integrated with secure payment gateways.",
+      title: "Portal Tenaga Kerja Penunjang",
+      description: "A full-cycle HR platform for end-to-end employee management, from recruitment to resignation. It streamlines onboarding, centralizes data, and automates processes for a more efficient workflow.",
       image: project2,
-      icon: <Smartphone className="w-6 h-6" />,
-      technologies: ["React Native", "TypeScript", "Firebase", "Stripe API", "Redux", "Expo"],
-      liveUrl: "#",
+      icon: <Globe className="w-6 h-6" />,
+      technologies: ["React Native", "ECMAScript", "Redux", "Tailwind CSS"],
+      liveUrl: "https://tkp.ddbtelkom.id/",
       githubUrl: "#",
-      featured: true
+      featured: false
     },
     {
-      title: "E-Commerce Platform", 
-      description: "Full-stack e-commerce solution with inventory management, payment processing, and admin dashboard. Features include product search, shopping cart, and order tracking.",
+      title: "Knowledge Repository", 
+      description: "A collaborative web application for knowledge sharing among employees. It provides a centralized repository for documents, articles, and best practices, complete with robust search and version control.",
       image: project3,
       icon: <ShoppingCart className="w-6 h-6" />,
-      technologies: ["Next.js", "Prisma", "PostgreSQL", "Stripe", "Tailwind CSS", "Vercel"],
+      technologies: ["React", "Redux", "Redux Saga", "Tailwind CSS", "Vercel"],
       liveUrl: "#",
       githubUrl: "#",
       featured: false
     },
     {
-      title: "Real-time Chat Application",
-      description: "A modern chat application with real-time messaging, file sharing, and group chat functionality. Built with React and Socket.io for seamless communication.",
+      title: "Infinite",
+      description: "A unified internal portal that consolidates applications for talent, legal, and etc. This single platform streamlines cross-divisional workflows and enhances collaboration by providing centralized access to critical tools.",
       image: project1,
       icon: <Globe className="w-6 h-6" />,
-      technologies: ["React", "Socket.io", "Express.js", "MongoDB", "JWT", "Material-UI"],
-      liveUrl: "#",
+      technologies: ["React","Vite", "Typescript", "Tailwind CSS", "Apexcharts", "Redux"],
+      liveUrl: "https://infinite.telkom-digital.id/",
       githubUrl: "#",
       featured: false
     },
     {
-      title: "Portfolio Website",
-      description: "A responsive portfolio website showcasing projects and skills. Built with modern web technologies and optimized for performance and SEO.",
+      title: "FAB Digital Telkom",
+      description: "A comprehensive web platform for end-to-end Fulfillment, Assurance, and Billing management. The platform leverages APIs and modern web applications to automate and streamline processes, ensuring efficient workflows and accurate data.",
       image: project2,
       icon: <Globe className="w-6 h-6" />,
-      technologies: ["React", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
-      liveUrl: "#",
+      technologies: ["React", "Vite", "TypeScript", "Tailwind CSS", "Framer Motion", "Redux"],
+      liveUrl: "https://fab.telkom.co.id/v4",
       githubUrl: "#",
-      featured: false
+      featured: true
     },
     {
-      title: "Weather Forecast App",
-      description: "A mobile weather application with location-based forecasts, severe weather alerts, and detailed weather analytics. Features beautiful UI and smooth animations.",
+      title: "Odissey Platform",
+      description: "The Online Digital Settlement & Revenue Assurance System (Odissey) is a digital platform from Telkom Indonesia to manage end-to-end reconciliation and settlement processes for Telkom's digital services.",
       image: project3,
-      icon: <Smartphone className="w-6 h-6" />,
-      technologies: ["Flutter", "Dart", "Weather API", "Google Maps", "Firebase", "Bloc"],
-      liveUrl: "#",
+      icon: <Globe className="w-6 h-6" />,
+      technologies: ["React", "TypeScript", "Tailwind CSS"],
+      liveUrl: "https://odissey.digipart.id/",
       githubUrl: "#",
       featured: false
     }
@@ -93,7 +103,7 @@ const Projects = () => {
                   <img 
                     src={project.image} 
                     alt={project.title}
-                    className="w-full h-48 object-cover transition-smooth group-hover:scale-105"
+                    className="w-full h-48 object-cover object-top transition-smooth group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-smooth" />
                 </div>
@@ -119,14 +129,14 @@ const Projects = () => {
                   </div>
                   
                   <div className="flex gap-3">
-                    <Button size="sm" className="flex-1">
+                    <Button onClick={() => window.open(project.liveUrl, '_blank')} size="sm" className="flex-1">
                       <ExternalLink className="w-4 h-4 mr-2" />
                       Live Demo
                     </Button>
-                    <Button variant="outline" size="sm" className="flex-1">
+                    {/* <Button variant="outline" size="sm" className="flex-1">
                       <Github className="w-4 h-4 mr-2" />
                       Code
-                    </Button>
+                    </Button> */}
                   </div>
                 </CardContent>
               </Card>
@@ -166,14 +176,14 @@ const Projects = () => {
                   </div>
                   
                   <div className="flex gap-2">
-                    <Button size="sm" className="flex-1 text-xs">
+                    <Button disabled={project.liveUrl === "#"} onClick={() => window.open(project.liveUrl, '_blank')} size="sm" className="flex-1 text-xs">
                       <ExternalLink className="w-3 h-3 mr-1" />
-                      Demo
+                      Link Application
                     </Button>
-                    <Button variant="outline" size="sm" className="flex-1 text-xs">
+                    {/* <Button variant="outline" size="sm" className="flex-1 text-xs">
                       <Github className="w-3 h-3 mr-1" />
                       Code
-                    </Button>
+                    </Button> */}
                   </div>
                 </CardContent>
               </Card>
