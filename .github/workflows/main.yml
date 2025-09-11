@@ -1,10 +1,12 @@
+name: Cleansing Every 5 Minutes
+
 on:
   schedule:
-  - cron: "*/5 * * * *"
+    - cron: '*/5 * * * *'  # setiap 5 menit
+
 jobs:
-  my_job:
-    name: clean ig temp
-    runs-on: ubuntu-22.04
+  curl_job:
+    runs-on: ubuntu-latest
     steps:
-    - name: curl api
-      run: curl --silent https://zaldi.my.id/bot/cleansing_temp_ig.php
+      - name: Curl silent request
+        run: curl -s https://zaldi.my.id/bot/cleansing_temp_ig.php
